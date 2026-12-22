@@ -1,0 +1,25 @@
+# virtual environment and Python cache
+venv/
+__pycache__/
+*.pyc
+
+# generated data (the pipeline recreates it); small samples are allowed
+data/raw/*.csv
+data/clean/*.csv
+!data/sample_*.csv
+
+# run logs (keep one sample)
+logs/*.log
+!logs/sample_pipeline_run.log
+
+# large and temporary files
+*.zip
+
+# Power BI local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# editor / system files
+.vscode/
+.DS_Store
+Thumbs.db
